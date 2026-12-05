@@ -1,0 +1,16 @@
+{
+  "name": "unhid-companion",
+  "version": "1.0.0",
+  "description": "Thin browser-extension companion for Unhid -- kept as its own product.",
+  "main": "popup.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

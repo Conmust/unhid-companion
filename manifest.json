@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Unhid Companion",
+  "version": "0.1.0",
+  "description": "Checks whether the page you're on has told Unhid what it collects about you, and opens your receipts if so.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["activeTab", "scripting"]
+}

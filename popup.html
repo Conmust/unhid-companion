@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Unhid Companion</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      width: 280px;
+      margin: 0;
+      padding: 16px;
+      color: #1a1a1a;
+    }
+    h1 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    p {
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 0 0 12px;
+      color: #444;
+    }
+    .state {
+      display: none;
+    }
+    .state.visible {
+      display: block;
+    }
+    a.button {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none;
+      color: #fff;
+      background: #0f6e56;
+      padding: 8px 14px;
+      border-radius: 6px;
+    }
+    a.button:hover {
+      background: #085041;
+    }
+  </style>
+</head>
+<body>
+  <h1>Unhid Companion</h1>
+
+  <div id="loading" class="state visible">
+    <p>Checking this page&hellip;</p>
+  </div>
+
+  <div id="found" class="state">
+    <p>This site uses Unhid. You can view what it's told Unhid about collecting your data.</p>
+    <a id="viewer-link" class="button" href="#" target="_blank" rel="noopener noreferrer">View your receipts</a>
+  </div>
+
+  <div id="not-found" class="state">
+    <p>Unhid wasn't detected on this page. This extension only works on sites that have integrated Unhid.</p>
+  </div>
+
+  <div id="restricted" class="state">
+    <p>This extension can't check browser or store pages &mdash; only regular websites.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
